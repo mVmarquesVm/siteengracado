@@ -1,0 +1,48 @@
+/* Configuração do Fundo (Papiro) */
+body {
+    background-color: #f4e4bc;
+    background-image: radial-gradient(#f4e4bc 20%, #e2d1a6 100%);
+    font-family: 'Georgia', serif;
+    color: #4b3621;
+    text-align: center;
+    padding: 50px;
+    margin: 0;
+    
+    /* ORGANIZAÇÃO EM LINHA */
+    display: flex;
+    flex-wrap: wrap; /* Faz os itens pularem para a linha de baixo se não couberem */
+    justify-content: center; /* Centraliza o conteúdo na tela */
+    gap: 30px; /* Espaço entre os itens */
+}
+
+/* Título Principal (Mantém no topo ocupando a largura total) */
+h1 {
+    width: 100%; /* Força o H1 a ocupar a linha inteira */
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    border-bottom: 2px solid #4b3621;
+    margin-bottom: 40px;
+    flex-shrink: 0; /* Garante que ele não tente "espremer" com os outros */
+}
+
+/* Estilo dos itens (H2 e Imagem) */
+h2 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    font-style: italic;
+    width: 250px; /* Mesma largura da imagem para alinhar certinho */
+}
+
+img {
+    width: 250px;
+    height: 200px; /* Altura fixa para ficarem todos alinhados na mesma altura */
+    object-fit: cover; /* Corta a imagem levemente para não distorcer o pão ou o leite */
+    border: 8px solid #fff;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+    border-radius: 4px;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
